@@ -293,3 +293,42 @@ button {
 button:hover {
   opacity: 0.85;
 }
+
+/* =========================
+   LAYOUT PRO
+========================= */
+
+.layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 220px;
+  background: #0b141c;
+  padding: 25px 15px;
+  border-right: 1px solid #1f2a36;
+}
+
+.sidebar h2 {
+  color: #ff4655;
+  margin-bottom: 30px;
+}
+
+.sidebar nav p {
+  margin: 15px 0;
+  color: #9ca3af;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.sidebar nav p:hover {
+  color: white;
+}
+
+/* CONTENIDO */
+.content {
+  flex: 1;
+  padding: 30px;
+}
