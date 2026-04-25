@@ -1,0 +1,295 @@
+/* =========================
+   RESET + BASE
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #0f1923;
+  color: white;
+}
+
+.home {
+  min-height: 100vh;
+  background: #0f1923;
+}
+
+/* =========================
+   ICONOS
+========================= */
+
+.icon {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+  filter: brightness(0) invert(1); /* los vuelve blancos */
+}
+
+/* =========================
+   NAVBAR (HOME)
+========================= */
+
+/* =========================
+   SIGN IN HOME
+========================= */
+
+.signin-button {
+  background: #1b2733;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: 0.3s;
+  overflow: hidden;
+}
+
+.signin-button:hover {
+  background: #ff4655;
+}
+
+/* reutilizamos tooltip */
+.signin-button .tooltip {
+  opacity: 0;
+  max-width: 0;
+  overflow: hidden;
+  transition: 0.3s;
+  white-space: nowrap;
+}
+
+.signin-button:hover .tooltip {
+  opacity: 1;
+  max-width: 80px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: #0b141c;
+}
+
+.navbar h2 {
+  color: #ff4655;
+}
+
+.navbar button {
+  background: #ff4655;
+  border: none;
+  padding: 10px 16px;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  color: #9ca3af;
+}
+
+/* =========================
+   PLAYER CARDS (HOME)
+========================= */
+
+.players {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px;
+}
+
+.card {
+  background: #1b2733;
+  padding: 20px;
+  border-radius: 12px;
+  width: 200px;
+  text-align: center;
+  border: 1px solid #2a3a4a;
+  transition: 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* =========================
+   LOGIN
+========================= */
+
+/* =========================
+   BOTÓN VOLVER LOGIN
+========================= */
+
+.back-button {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background: #1b2733;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: 0.3s;
+  overflow: hidden;
+}
+
+.back-button:hover {
+  background: #ff4655;
+}
+
+/* TEXTO OCULTO */
+.tooltip {
+  opacity: 0;
+  max-width: 0;
+  overflow: hidden;
+  transition: 0.3s;
+  white-space: nowrap;
+}
+
+/* AL HACER HOVER */
+.back-button:hover .tooltip {
+  opacity: 1;
+  max-width: 80px;
+}
+
+.login-container {
+  display: flex;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-box {
+  background: #1b2733;
+  padding: 40px;
+  border-radius: 12px;
+  width: 320px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.login-box h2 {
+  text-align: center;
+}
+
+.login-box input {
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+}
+
+.login-box button {
+  background: #ff4655;
+  border: none;
+  padding: 10px;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* =========================
+   DASHBOARD
+========================= */
+
+/* =========================
+   PROFILE BANNER
+========================= */
+
+.profile-banner {
+  background: linear-gradient(135deg, #1b2733, #0f1923);
+  padding: 30px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.profile-info h2 {
+  font-size: 28px;
+}
+
+.profile-info p {
+  color: #9ca3af;
+}
+
+/* =========================
+   STATS
+========================= */
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.stat-card {
+  background: #1b2733;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  border: 1px solid #2a3a4a;
+}
+
+.stat-card h3 {
+  color: #9ca3af;
+  font-size: 14px;
+}
+
+.stat-card p {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.dashboard {
+  padding: 30px;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 15px;
+}
+
+/* =========================
+   BOTONES GENERALES
+========================= */
+
+button {
+  transition: 0.2s;
+}
+
+button:hover {
+  opacity: 0.85;
+}
